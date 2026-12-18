@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>案件3 ミラーサイト群と共通テンプレート</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;color:#222;max-width:860px;margin:0 auto;padding:32px 20px;background:#fafafa}
+h1{font-size:22px} h2{font-size:18px;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:36px}
+h3{font-size:16px;margin-top:24px}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff}
+th,td{border:1px solid #ccc;padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}
+th{background:#f0f0f0;width:180px}
+code{word-break:break-all}
+</style>
+</head>
+<body>
+<h1>案件3：ミラーサイト群と共通テンプレート</h1>
+<p>確認日：2026-12-14</p>
+
+<h2>対象ドメイン（同一テンプレートを確認したもの）</h2>
+<ul>
+<li><code>tradenote.xsrv.jp</code> ― サイト名「婚活恋活部」</li>
+<li><code>app.sakura.ne.jp</code> ― サイト名「婚活恋活部」「恋愛婚活Q&amp;A」等</li>
+<li><code>matchingapp.skr.jp</code> ― サイト名「マッチングアプリの実態調査」</li>
+</ul>
+<p>ドメインとサイト名は異なるが、後述のとおり著者表示・比較表・画像ファイル・記事テンプレートが共通しており、同一の仕組みで量産されていると見られる。</p>
+
+<h2>共通要素（実際に確認したもの）</h2>
+<h3>1. 著者表示とサイト説明が同一</h3>
+<p>tradenote.xsrv.jp の各記事と app.sakura.ne.jp の記事に、同一の著者表示「婚活恋活の話をする人（さくら田ひなた）」と、同一のサイト説明文（「婚活恋活部は、婚活恋愛診断、マッチングアプリや街コン/合コン、婚活恋活パーティー、結婚相談所などのブログメディアです。実体験や取材、SNS分析、心理学など、独自調査に基づいた…」）が掲載されている。</p>
+
+<h3>2. 比較表ブロックが文面・数値まで同一</h3>
+<p>記事本文の前に置かれる「マッチングアプリ比較表（R18・当サイト調べ）」と会員数ランキング表が、ドメインをまたいで同一である。確認した範囲では、各アプリの説明文が一字単位で同じであり、ランキング表の数値も同一である（例：ペアーズ 2700万人・年齢層 54％／28％／12％／6％、タップル 2300万人・78％／16％／5％／1％、Omiai 1000万人・42％／44％／11％／3％）。表の注記（非公開のため推定である旨、Omiaiは2024年7月時点の数字である旨等）も同一である。この比較表の後に続く「マッチングアプリの選び方」の定型文も同一である。</p>
+
+<h3>3. 画像ファイルの使い回し</h3>
+<p>ファイル名（ハッシュ文字列）が同一の画像が、別ドメインの記事で使われている（例：<code>0de62e27e2d5c4d8ec2c25da65189a88.png</code> は tradenote.xsrv.jp のバチェラーデート記事と app.sakura.ne.jp の秋田県ページの双方に出現する。他にも複数の画像ファイル名が両ドメインで一致する）。</p>
+
+<h3>4. 「要注意人物」記事のテンプレートが同一</h3>
+<ul>
+<li>タイトル形式：「（アプリ名）のやばい／危険 要注意人物男女一覧！特徴と見分け方」</li>
+<li>冒頭形式：運営の監視があるため要注意人物に会うことはほぼない、としたうえで男女別の特徴と見分け方へ進む同一の導入</li>
+<li>本文の前に比較表を配置し、本文中に「（アプリ名）口コミ評判と出会い方」への導線を置く構成</li>
+</ul>
+
+<h2>追加で確認したページ</h2>
+<table>
+<tr><th>URL</th><td><code>https://matchingapp.skr.jp/cuddle-sakura/</code></td></tr>
+<tr><th>タイトル</th><td>カドルのやばい要注意人物男女一覧！特徴と見分け方</td></tr>
+<tr><th>備考</th><td>上記テンプレートどおりの「要注意人物」記事。本文前に既婚者アプリ比較表（料金・キャンペーン表記付き）が配置されている。URLのスラッグに「sakura」を含む。</td></tr>
+</table>
+<table>
+<tr><th>URL</th><td><code>https://tradenote.xsrv.jp/bachelordate-code/</code></td></tr>
+<tr><th>タイトル</th><td>〖2026最新！初回無料〗バチェラーデート招待コード/コミットキャンペーン/クーポン情報</td></tr>
+<tr><th>備考</th><td>ページ表示日 2026年11月3日。本文冒頭に招待コードそのものが掲載され、公式サイトへの登録導線が置かれている。比較表ブロックは他ドメインと同一。</td></tr>
+</table>
+<table>
+<tr><th>URL</th><td><code>https://tradenote.xsrv.jp/omiai-campaign/</code></td></tr>
+<tr><th>タイトル</th><td>〖1週間無料とは？〗Omiaiキャンペーン/クーポン割引セール情報〖男性/ミッションクリア反映時間されない/メッセージし放題〗</td></tr>
+<tr><th>備考</th><td>タイトル内に検索語句（「ミッションクリア反映時間されない」「メッセージし放題」等）を詰め込んだ形。比較表ブロックは他ドメインと同一。</td></tr>
+</table>
+<table>
+<tr><th>URL</th><td><code>https://tradenote.xsrv.jp/tinder-dangerous/</code></td></tr>
+<tr><th>タイトル</th><td>〖名前/写真は？やばいやめとけ？〗Tinder要注意人物リスト/サクラ業者一覧〖この男女危険/外国人怪しい？ティンダー2ch5ch知恵袋他〗</td></tr>
+<tr><th>備考</th><td>検索結果で確認。タイトル内に「名前や写真は？」「都道府県別の要注意人物男女のリストは？」といった検索語句を詰め込んだ形。</td></tr>
+</table>
+<table>
+<tr><th>URL</th><td><code>https://app.sakura.ne.jp/sinkenkosai-kissepisode/</code></td></tr>
+<tr><th>タイトル</th><td>真剣交際のキスエピソードの傾向まとめ〖結婚相談所〗</td></tr>
+<tr><th>備考</th><td>このページ自体は危険ワードの記事ではない。同一著者表示・同一テンプレートで作られ、末尾に結婚相談所比較表と比較表への導線が付く点を示す参考として収録する。</td></tr>
+</table>
+
+<h2>アーカイブ</h2>
+<p>cuddle-sakura：保存済み。<code>https://web.archive.org/web/20261214135518/https://matchingapp.skr.jp/cuddle-sakura/</code>（2026-12-14。保存は2件：2026-02-23／2026-12-14）<br>
+bachelordate-code／omiai-campaign／sinkenkosai-kissepisode：2026-12-14の保存試行では、記事本体ではなくQRトラッキングページ（x-storage.cir.io の tracking-qr。アプリ「ディースリー（旧ダイン）」向けのQRで、参照元として各記事URLが埋め込まれている）へのリダイレクト先だけが保存され、記事本体の保存は成立しなかった。ページ内にアプリ計測用のQR導線が組み込まれていること自体は、この結果からも読み取れる。</p>
+
+<p><a href="index.html">一覧へ戻る</a></p>
+</body>
+</html>

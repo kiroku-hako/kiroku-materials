@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>案件12 同一運営による別分野サイトのネットワーク</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;color:#222;max-width:860px;margin:0 auto;padding:32px 20px;background:#fafafa}
+h1{font-size:22px} h2{font-size:18px;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:36px}
+h3{font-size:16px;margin-top:24px}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff}
+th,td{border:1px solid #ccc;padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}
+th{background:#f0f0f0;width:180px}
+code{word-break:break-all}
+</style>
+</head>
+<body>
+<h1>案件12：同一運営による別分野サイトのネットワーク</h1>
+<p>確認日：2026-12-17</p>
+<p>本媒体の運営は、マッチングアプリ分野のサイト群（案件3）にとどまらず、介護・仕事・お金など別分野のサイトも同じ仕組みで運営していることが確認できた。ここでは、その結びつきの証拠と、収益化（ASP）の共有状況を記録する。</p>
+
+<h2>1. johobu.xsrv.jp（サイト名「おすすめ情報部」）― 画像ファイルの完全一致で同一運営を確認</h2>
+<ul>
+<li>記事例：<code>https://johobu.xsrv.jp/kaiteku-kaigosi/</code>（タイトル「カイテクアプリとは？介護士の口コミ評判まとめ」）</li>
+<li>吹き出しに使われるキャラクター画像ファイル <code>af9a7382d3ed0a886c8af35fb4018f05.png</code> が、tradenote.xsrv.jp と johobu.xsrv.jp の双方に存在し、ダウンロードして照合したところ<strong>バイト単位で完全一致</strong>した（MD5：b3c046bcef5b92a484352e3846fdc54c、86,670バイト）。</li>
+<li>他にも <code>9bdb2bdb02474e55afe872b9451615c0.png</code>、<code>ee5cbc5e105be54b39a2ae345ddbda4e.png</code> など、ファイル名が同一の画像が両ドメインで使われている。</li>
+<li>著者表示は「おすすめ情報の話をする人（乃木ハルト）」で、本体側の著者表示「婚活恋活の話をする人」と同じ命名の型である。</li>
+<li>johobu.xsrv.jp の記事からは、tradenote.xsrv.jp と workmoney.sakura.ne.jp の双方へのリンクが置かれており、サイト同士がネットワークとして結ばれている。</li>
+</ul>
+
+<h2>2. workmoney.sakura.ne.jp（サイト名「仕事とお金の情報部」）</h2>
+<ul>
+<li>サイト名・著者表示の型、使用テーマ（AFFINGER）が本体側と一致する。</li>
+<li>johobu.xsrv.jp の記事からリンクが置かれており、ネットワークの一部であることがリンク面で確認できる。</li>
+<li>なお、画像ファイルのバイト単位の一致は、このサイトについては未確認である（確認できた範囲のみを記す）。</li>
+</ul>
+
+<h2>3. ASP（アフィリエイト）の共有</h2>
+<p>johobu.xsrv.jp の記事1ページ（kaiteku-kaigosi）に置かれた外部リンクの内訳は、次のとおりだった。</p>
+<table>
+<tr><th>A8.net（px.a8.net）</th><td>21件</td></tr>
+<tr><th>レントラックス（rentracks.jp）</th><td>20件</td></tr>
+<tr><th>Circuit X／フクロウラボ（cir.io）</th><td>6件</td></tr>
+<tr><th>afb（afi-b.com）</th><td>3件</td></tr>
+<tr><th>beginner.click（運営自身のマッチング系ドメイン）</th><td>2件</td></tr>
+</table>
+<p>別分野のサイトも、本体のマッチングアプリ分野と<strong>同じASP群</strong>で収益化されている。ASP側のアカウント・提携関係は、分野をまたいで運営と結ばれているとみられる。</p>
+
+<h2>4. 導線の向き（2026-12-17確認）</h2>
+<p>各サイトの記事ページをサンプルし、ドメイン間のリンクの向きを数えた。</p>
+<table>
+<tr><th>johobu.xsrv.jp の記事4ページ</th><td>各ページから tradenote.xsrv.jp へ1〜6件、beginner.click へ2〜9件のリンクが恒常的に置かれている。workmoney.sakura.ne.jp へのリンクも確認できた。</td></tr>
+<tr><th>workmoney.sakura.ne.jp の記事2ページ</th><td>各ページから johobu.xsrv.jp へ25件のリンク。tradenote.xsrv.jp への直接のリンクは、このサンプルでは確認できなかった。</td></tr>
+<tr><th>tradenote.xsrv.jp の記事2ページ</th><td>beginner.click と app.sakura.ne.jp（いずれもマッチング分野の自ドメイン）へのリンクのみで、johobu.xsrv.jp・workmoney.sakura.ne.jp へのリンクは確認できなかった。</td></tr>
+</table>
+<p>観察できる事実としては、リンクの流れは<strong>別分野サイトからマッチングアプリ分野へ向かう向きが主で、逆向きは確認できない</strong>。この非対称から読みうる可能性は2つある。</p>
+<ul>
+<li>別分野サイトが入口となり、集めた読者をASP経由の導線も含めてマッチングアプリ分野へ流す構造である可能性</li>
+<li>マッチングアプリ分野のサイト群が落とされる前提の表看板であり、最終的な受け皿は別分野サイト側にある可能性</li>
+</ul>
+<p>本来の目的は外部からは分からない。ここでは、確認できたリンクの向きと、そこから読みうる可能性のみを記録する。</p>
+
+<h2>5. アプリ案件の導線（自ドメインのリダイレクトでASPを隠す形）</h2>
+<p>2026-12-17確認。本体サイトには、アプリ名に「app」を付けただけのリダイレクト専用URLが置かれており、ページのHTMLにはASPの名前が現れない形で、アプリのインストール案件へ飛ばしている。</p>
+<table>
+<tr><th>tradenote.xsrv.jp/happymailapp</th><td>app.seedapp.jp（seedApp＝現・A8app。運営は株式会社ファンコミュニケーションズ＝A8.netと同じ会社）へ転送。パラメータは ad/901、site=9836、article=16247。その先は Adjust を経て App Store のハッピーメール公式アプリへ届く。</td></tr>
+<tr><th>tradenote.xsrv.jp/pcmaxapp</th><td>同じく app.seedapp.jp へ転送。ad/2994、site=9836、article=16659。</td></tr>
+<tr><th>tradenote.xsrv.jp/yycapp</th><td>c2.cir.io（Circuit X／フクロウラボ）の短縮リンクへ転送。</td></tr>
+<tr><th>tradenote.xsrv.jp/marrishapp</th><td>同じく c2.cir.io へ転送。</td></tr>
+</table>
+<ul>
+<li>名指ししたアプリ本人（ハッピーメール、PCMAX）のインストール案件が、危険ワード記事を運営する同じサイトから、A8.net の運営会社が手がけるアプリ専門ASP（A8app）経由で配信されている。</li>
+<li>seedApp 側のパラメータ（site=9836 等）は、ASP側でメディアを特定できる情報である。</li>
+</ul>
+
+<p>補足として、ASP側の事情についても書いておきます。提携の審査の時点では、別の無難なページを見て広告が渡された可能性はあります。その後にページが危険ワードの型へ作り替えられても、広告リンクはそのまま残る、という形です。実際、本体サイトでは、内容が書き換えられた後もアフィリエイトリンクが残り続けた例が確認されています（案件1・案件11）。問題は、渡した側の最初の判断よりも、作り替えられた後もリンクが残り続けている現状のほうにあります。</p>
+
+<h2>6. この案件の意味</h2>
+<ul>
+<li>運営はマッチングアプリ専業ではなく、複数の分野で同型の量産を行うネットワーク型である。</li>
+<li>すでにASP・サーバー会社へ報告したドメイン（tradenote.xsrv.jp 等）と、別分野のサイトは、同じ運営・同じ収益基盤の上にある。</li>
+<li>エックスサーバー（xsrv.jp）とさくらインターネット（sakura.ne.jp）の共有ドメインの上に、本体以外のサイトも乗っている。</li>
+</ul>
+
+<p><a href="index.html">トップへ戻る</a></p>
+</body>
+</html>

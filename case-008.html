@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>案件8 画像ALTへのタイトル文の大量複製</title>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;color:#222;max-width:860px;margin:0 auto;padding:32px 20px;background:#fafafa}
+h1{font-size:22px} h2{font-size:18px;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:36px}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff}
+th,td{border:1px solid #ccc;padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}
+th{background:#f0f0f0}
+code{word-break:break-all}
+</style>
+</head>
+<body>
+<h1>案件8：画像ALTへのタイトル文の大量複製</h1>
+<p>確認日：2026-12-14。確認方法：各ページのHTMLから img 要素の alt 属性を抽出・集計した。</p>
+
+<h2>ALTとは何か</h2>
+<p>ALT（代替テキスト）は、画像タグに付ける説明文である。本来の目的は、(1)画像が表示できないときに代わりに文字で内容を伝えること、(2)目の不自由な人が使う読み上げソフトに、画像の内容を音声で伝えること、(3)検索エンジンが画像の内容を理解する手がかりにすること、である。つまり「その画像が何を写しているか」を書く場所である。</p>
+<p>本件の問題は、この場所に「その画像の説明」ではない文章が入っている点にある。2つの形がある。</p>
+<ul>
+<li><strong>画像と無関係な記事タイトル</strong>：比較表の中の小さなアイコン画像（各サービスのファビコン）に、その画像とは無関係な別記事のタイトル全文がALTとして付けられている。例：バチェラーデートのファビコン画像のALTが「【ブラック/ダイヤモンド/ゴールドメンバーランクの男女レベルは？】バチェラーデート口コミ評判と出会い方」、Teeeのファビコン画像のALTが「【招待コード/男女レベル/審査落ちた？】Teeeの口コミ評判【ティーマッチングアプリ】」。アイコンの説明ではなく、検索語句を含む記事タイトルそのものである。</li>
+<li><strong>同一タイトル文の大量複製</strong>：ページのタイトル文が、そのページの画像のALTとして何十回〜何百回も繰り返されている（下表）。</li>
+<li><strong>別アプリの記事タイトルの混入</strong>：タップルの要注意人物記事（tradenote.xsrv.jp/tapple-dangerous/）の中に、ハッピーメールの記事タイトル「【電話番号バレる？】ハッピーメール電話番号なしの登録方法」をALTに持つ画像がある。ブライダルネットの要注意人物記事にも同じハッピーメールのALTが2件ある。ペアーズ（女）の要注意人物記事には、ティンダー（女）の記事タイトルをALTに持つ画像が2件ある。ページの内容と無関係な別記事のタイトルが、画像の説明として紛れ込んでいる。</li>
+</ul>
+<p>読み上げソフトを使う読者には、画像と関係のない記事タイトルが繰り返し読み上げられることになる。本来は読者を助けるための仕組みを、検索順位を操作するためのキーワードの置き場所として使っている形であり、Googleのスパムポリシーの「キーワードの乱用」にあたる。</p>
+<p>調べ方：ページのソース表示（Ctrl+U）で「alt=」を検索すると、各画像に付けられたALTが確認できる。本資料の件数は、HTMLからalt属性を抽出して集計した。</p>
+
+<h2>集計結果</h2>
+<table>
+<tr><th>ページ</th><th>同一ALTの出現回数</th><th>ALTの内容</th></tr>
+<tr><td><code>app.sakura.ne.jp/youtyuijinbutu-akita/</code></td><td>386回</td><td>「恋愛婚活Q&amp;A | マッチングアプリの要注意人物男女一覧」</td></tr>
+<tr><td><code>app.sakura.ne.jp/pairs-one-night/</code></td><td>102回</td><td>「婚活恋活部 | マッチングアプリのやり逃げとは？やり逃げされる女/する男の心理や特徴と対策」</td></tr>
+<tr><td><code>tradenote.xsrv.jp/happymail-danger/</code></td><td>17回以上</td><td>「婚活恋活部 | ハッピーメールの危険/要注意人物男女一覧！特徴と見分け方」</td></tr>
+<tr><td><code>tradenote.xsrv.jp/jmail-gyosyaattemita/</code></td><td>29回</td><td>「婚活恋活部 | Jメールで業者に会ってみたまとめ」</td></tr>
+</table>
+
+<h2>あわせて確認したこと</h2>
+<ul>
+<li>ALTは画像の内容の説明ではなく、そのページのタイトル文そのものである。</li>
+<li>比較表のファビコン画像（Googleのファビコンサービス経由の小さなアイコン）に、そのアプリの口コミ評判記事のタイトル全文がALTとして付けられている（pairs-one-night で確認。Teee、バチェラーデート、東カレデート、マリッシュ、タップル、ブライダルネット、カップリンク、WIPPY等）。</li>
+<li>結果として、1ページの中に検索語句を含むタイトル文が、本文とは別に画像ALTの形で大量に繰り返し置かれている。</li>
+</ul>
+
+<h2>この手法で何が起きるか（書いていないアプリの検索需要まで取れる）</h2>
+<ul>
+<li>ALTの文字列は検索の対象になる。そのため、あるアプリの記事の中に、別アプリの名前を含むタイトル文がALTとして入っていると、別アプリの名前で検索したときに、その記事が表示されうる。</li>
+<li>仕組みの例：withの「要注意人物」記事を書いていなくても、「with 要注意人物」で検索すると、ALTにそのタイトル文を含む、タップルの要注意人物記事が出てくる、ということが起きる。</li>
+<li>実際に、「YYC 詐欺」を含むタイトル文が、無関係な記事のプロフィール画像のALTに使われ、検索に表示される例が確認されている。</li>
+<li>つまりこの手法を悪用すれば、記事を実際に書いたアプリの範囲を超えて、名前だけを使ったアプリの検索需要からも集客ができる。書いていないアプリの名前まで比較表とALTに並んでいるのは、このためとみられる。</li>
+</ul>
+<p>検索結果の実例（2026-12-18、「マッチングアプリ 免許証 怖い」で検索）：最上位に対象媒体の「年齢詐称・偽造」を扱う記事（tradenote.xsrv.jp/pairs-cheat）が表示され、画像の欄には運転免許証の画像が並ぶ。「怖い」という不安の語句と、免許証のような個人情報そのものの画像が、検索結果の中で結び付いて表示される状態が起きている。画像に付けられた文字列（ALT）が検索に使われる以上、こうした結び付きは、画像の本来の説明とは無関係に作り出すことができる。</p>
+<p>（検索結果の画面には、免許証の写真など個人の顔や情報が写る画像が含まれるため、画像そのものは本資料には掲載しない。文章による記録のみとする。）</p>
+
+<p><a href="index.html">一覧へ戻る</a></p>
+</body>
+</html>
